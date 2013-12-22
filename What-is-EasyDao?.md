@@ -1,6 +1,6 @@
 EasyDao is a lightweight, fast and flexible model and Dao code generator.
 Written in Java, generate Java POJO and Dao from database.
-There is no heavy weight technologies (Hibernate, JPA, etc.) and no need other tools.
+There is no heavy weight technologies (Hibernate, JPA, etc.) and no needs other tools or jars.
 
 # How does it work?
 **If you start EasyDao it will be generate Java source code (model and Dao) from a database, and create a jar file.** Before you start it, you have to set configuration, at least database connection. That's all!
